@@ -17,23 +17,18 @@
 | userId      | integer  | not null, foreignKey |
 | Ingredients | text  | not null |
 | Directions | text | not null|
+| imgUrl | string | --------- |
 * `userId` references `Users.id` table
 
 ## `DrinkList`
 | column name | datatype | details |
 | ----------- | -------- | ------- |
 | id          | integer    | not null, primary key |
+| name        | string      | not null |
 | userId      | integer    | not null, foreign key |
 | cocktailId | integer | not null, foreign key|
+| imgUrl     |  string  |  
 * `userId` references `Users.id` table
 * `cocktailId` references `cocktails.id` table
 
-## `Images`
-| column name | datatype | details |
-| ----------- | -------- | ------- |
-| id          | integer    | not null, primary key |
-| userId      | integer    | not null, foreign key |
-| CocktailId | integer | not null, foreign key |
-| imgUrl    | varchar    | -------- |
-* `userId` references `Users.id` table
-* 'cocktailId' references 'cocktails.id' table
+
