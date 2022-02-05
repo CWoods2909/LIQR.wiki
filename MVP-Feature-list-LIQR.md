@@ -13,9 +13,9 @@
 * Logged in user can update a user related cocktail.
 * Logged in user can delete a user related cocktail.
 ## 4. Drink List
-* Logged in user can view their cocktail menu.
-* Logged in user can update/add to their cocktail menu.
-* Logged in user can delete items from their cocktail menu.
+* Logged in user can view their drink list menu.
+* Logged in user can update/add to their drink list menu.
+* Logged in user can delete items from their drink list menu.
 ## 5. Bonus Features
 * comments
 *likes
