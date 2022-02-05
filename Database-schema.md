@@ -34,6 +34,6 @@
 | id          | integer    | not null, primary key |
 | userId      | integer    | not null, foreign key |
 | CocktailId | integer | not null, foreign key |
-| imgUrl    | varchar    |  |
+| imgUrl    | varchar    | -------- |
 * `userId` references `Users.id` table
 * 'cocktailId' references 'cocktails.id' table
