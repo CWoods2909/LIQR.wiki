@@ -2,4 +2,5 @@ Welcome to the LIQR wiki!
 
 
 
-![image](https://user-images.githubusercontent.com/83300311/152652148-a2acc4d9-f595-4da5-b5b8-5ce2d58e2427.png)
+![image](https://user-images.githubusercontent.com/83300311/152652308-d8a33009-c919-4ae0-b452-1950c2ae7cef.png)
+
