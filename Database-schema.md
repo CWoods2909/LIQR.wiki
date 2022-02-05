@@ -13,10 +13,11 @@
 | id          | integer  | not null, PK|
 | name        | varchar  | not null, unique |
 | userId      | integer  | not null, foreignKey |
-| Ingredients      | text  | not null |
+| Ingredients | text  | not null |
+| Directions | text | not null|
 * `userId` references `Users.id` table
 
-## `Cocktail menu`
+## `Cocktail recipes`
 | column name | datatype | details |
 | ----------- | -------- | ------- |
 | id          | integer    | not null, primary key |
