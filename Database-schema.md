@@ -9,7 +9,7 @@
 |updatedAt | TimeStamp | not null |
 
 
-## `Cocktails`
+## `Cocktail's`
 | column name | datatype | details |
 | ----------- | -------- | ------- |
 | id          | integer  | not null, PK|
@@ -19,13 +19,12 @@
 | Directions | text | not null|
 * `userId` references `Users.id` table
 
-## `Recipe`
+## `Recipe's`
 | column name | datatype | details |
 | ----------- | -------- | ------- |
 | id          | integer    | not null, primary key |
 | userId      | integer    | not null, foreign key |
-| recipeId      | integer    | not null, foreign key |
-
+| cocktailId | integer | not null, foreign key|
 * `userId` references `Users.id` table
 * `cocktailId` references `cocktails.id` table
 
