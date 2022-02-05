@@ -27,7 +27,7 @@
 | name        | string      | not null |
 | userId      | integer    | not null, foreign key |
 | cocktailId | integer | not null, foreign key|
-| imgUrl     |  string  |  
+| imgUrl     |  string  |  ------------ |
 * `userId` references `Users.id` table
 * `cocktailId` references `cocktails.id` table
 
