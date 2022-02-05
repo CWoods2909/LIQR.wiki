@@ -19,7 +19,7 @@
 | Directions | text | not null|
 * `userId` references `Users.id` table
 
-## `Recipe's`
+## `DrinkList`
 | column name | datatype | details |
 | ----------- | -------- | ------- |
 | id          | integer    | not null, primary key |
@@ -33,7 +33,7 @@
 | ----------- | -------- | ------- |
 | id          | integer    | not null, primary key |
 | userId      | integer    | not null, foreign key |
-| RecipeId      | integer    | not null, foreign key |
+| CocktailId | integer | not null, foreign key |
 | imgUrl    | varchar    |  |
 * `userId` references `Users.id` table
-* `recipeId` references `recipe.id` table
+* 'cocktailId' references 'cocktails.id' table
