@@ -5,8 +5,8 @@
 | username        | String(30)     | not null, unique  |
 | email |  String(256)    | not null, unique  |         
 | hashedPassword | string.binary     | not null |
-| createdAt | TimeStamp | |
-|updatedAt | TimeStamp | |
+| createdAt | TimeStamp | not null |
+|updatedAt | TimeStamp | not null |
 
 
 ## `Cocktails`
@@ -24,7 +24,7 @@
 | ----------- | -------- | ------- |
 | id          | integer    | not null, primary key |
 | userId      | integer    | not null, foreign key |
-| cocktailId      | integer    | not null, foreign key |
+| recipeId      | integer    | not null, foreign key |
 
 * `userId` references `Users.id` table
 * `cocktailId` references `cocktails.id` table
@@ -37,4 +37,4 @@
 | RecipeId      | integer    | not null, foreign key |
 | imgUrl    | varchar    |  |
 * `userId` references `Users.id` table
-* `showId` references `Shows.id` table
+* `recipeId` references `recipe.id` table
