@@ -14,6 +14,7 @@
 | ----------- | -------- | ------- |
 | id          | integer  | not null, PK|
 | name        | varchar  | not null, unique |
+| liquorType   | varchar | not null|
 | userId      | integer  | not null, foreignKey |
 | Ingredients | text  | not null |
 | Directions | text | not null|
