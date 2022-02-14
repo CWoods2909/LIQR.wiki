@@ -19,16 +19,18 @@
 | Ingredients | text  | not null |
 | Directions | text | not null|
 | imgUrl | string | --------- |
+| createdAt | TimeStamp | not null |
+| updateAt | TimeStamp | not null |
 * `userId` references `Users.id` table
 
 ## `DrinkList`
 | column name | datatype | details |
 | ----------- | -------- | ------- |
 | id          | integer    | not null, primary key |
-| name        | string      | not null |
 | userId      | integer    | not null, foreign key |
 | cocktailId | integer | not null, foreign key|
-| imgUrl     |  string  |  ------------ |
+| createdAt | TimeStamp | not null |
+| updateAt | TimeStamp | not null |
 * `userId` references `Users.id` table
 * `cocktailId` references `cocktails.id` table
 
