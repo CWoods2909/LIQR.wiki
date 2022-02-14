@@ -5,7 +5,7 @@
  * npm install
 
 3. Create a postgresql user with CREATEDB and PASSWORD
- * CREATE USER auth_app WITH CREATEDB PASSWORD password
+ * CREATE USER auth_app WITH CREATEDB PASSWORD 'password'
 
 4. Create a .env file in the backend directory based on the .env.example file found in the backend root directory.
 
